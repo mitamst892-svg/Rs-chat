@@ -1,1 +1,16 @@
-# Rs-chat
+# AddaChat/
+├── settings.gradle.kts
+├── build.gradle.kts
+├── gradle.properties
+└── app/
+ ├── build.gradle.kts
+ ├── proguard-rules.pro
+ └── src/main/
+ ├── AndroidManifest.xml
+ ├── java/com/example/addachat/MainActivity.kt
+ └── res/
+ ├── layout/activity_main.xml
+ ├── values/strings.xml
+ ├── values/themes.xml
+ ├── values/colors.xml
+ └── xml/network_security_config.xml
